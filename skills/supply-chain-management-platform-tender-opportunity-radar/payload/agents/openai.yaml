@@ -1,0 +1,19 @@
+display_name: "供应链管理平台招投标商机雷达"
+display_name_en: "Supply Chain Management Platform Tender Opportunity Radar"
+short_description: "发现供应链管理平台招投标线索，核验功能模块、对接系统与建设性质"
+description: "查询供应链管理平台、供应链协同与供应商管理系统的采购、中标及采购意向公告，覆盖寻源与采购协同、供应商准入与绩效评价、订单履约与对账结算、需求与供应计划、库存协同、物流协同、供应链控制塔与可视化风控的新建、升级改造、国产化替换、云服务订阅、集成实施、数据迁移与运维；具体功能模块、对接系统、部署方式、许可数量及信创与等保要求以公告及采购文件原文为准，不预设配置。默认全国近30个自然日第1页，分析默认近6个月有限样本。区分企业集团供应链平台、供应商关系管理与供应链计划可视化三类；电子采购交易平台、WMS仓储执行、MES车间执行、ERP整体建设、供应链金融、软件供应链安全及物流运输服务不自动纳入。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $supply-chain-management-platform-tender-opportunity-radar 查找供应链管理平台招投标商机，并依据公告核验平台覆盖范围、功能模块、与 ERP、WMS、电子采购系统的对接范围、部署方式及信创与等保要求。"
+examples_zh:
+  - "查全国近30天供应链管理平台采购公告，先看第1页。"
+  - "核验这份招标是否明确写出供应链平台的覆盖范围、功能模块、与 ERP、WMS、电子采购系统的对接范围、部署方式及信创与等保要求。"
+  - "分析近6个月供应链管理平台招投标公告的地区分布，区分集团供应链平台、供应商关系管理与供应链计划可视化，说明样本范围与限制。"
+examples_en:
+  - "Find supply chain management platform procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states the platform scope, functional modules, interfaces with ERP, WMS and e-procurement systems, deployment model, and security compliance requirements."
+  - "Analyze the regional distribution of supply chain management platform tenders over the last six months, separating group supply chain suites, supplier relationship management and planning or control-tower platforms, and state the sample limits."
+interface:
+  display_name: "供应链管理平台招投标商机雷达"
+  short_description: "发现供应链管理平台招投标线索，核验功能模块、对接系统与建设性质"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $supply-chain-management-platform-tender-opportunity-radar 查找并核验供应链管理平台招投标商机。"
